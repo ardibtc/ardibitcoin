@@ -1,0 +1,17 @@
+body{
+    background:#111;
+    color:white;
+    margin:0;
+    text-align:center;
+}
+
+h1{
+    padding:20px;
+}
+
+img{
+    width:100%;
+    max-width:900px;
+    display:block;
+    margin:auto;
+}
